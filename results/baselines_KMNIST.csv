@@ -1,0 +1,4 @@
+dataset,seed,dense_acc,expected
+KMNIST,0,92.86,92.86
+KMNIST,42,93.63,93.63
+KMNIST,123,92.74,92.74

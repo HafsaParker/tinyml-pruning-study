@@ -1,0 +1,4 @@
+dataset,seed,dense_acc,expected
+FashionMNIST,0,89.62,89.62
+FashionMNIST,42,89.13,89.13
+FashionMNIST,123,89.32,89.32

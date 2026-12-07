@@ -1,0 +1,4 @@
+dataset,seed,dense_acc,expected
+MNIST,0,98.6,98.6
+MNIST,42,98.78,98.78
+MNIST,123,98.72,98.72
