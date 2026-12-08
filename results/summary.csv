@@ -1,0 +1,4 @@
+dataset,windows,mean,std
+MNIST,"1, 3, -1",1.0,2.0
+FashionMNIST,"12, 26, 11",16.33,8.39
+KMNIST,"5, 9, 12",8.67,3.51

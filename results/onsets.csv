@@ -1,0 +1,10 @@
+dataset,seed,baseline_acc,raw_wobble,wobble,warning_onset,collapse_onset,window,notebook09_window,match
+MNIST,0,98.6,0.43,2.0,68,69,1,1,yes
+MNIST,42,98.78,0.25,2.0,54,57,3,3,yes
+MNIST,123,98.72,0.23,2.0,72,71,-1,-1,yes
+FashionMNIST,0,89.62,2.13,2.13,41,53,12,12,yes
+FashionMNIST,42,89.13,2.7,2.7,31,57,26,26,yes
+FashionMNIST,123,89.32,2.47,2.47,50,61,11,11,yes
+KMNIST,0,92.86,1.51,2.0,53,58,5,5,yes
+KMNIST,42,93.63,1.18,2.0,46,55,9,9,yes
+KMNIST,123,92.74,0.47,2.0,46,58,12,12,yes

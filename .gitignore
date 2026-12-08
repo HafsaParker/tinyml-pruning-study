@@ -1,2 +1,3 @@
 data/
 Fashion_MNIST_Multi seed_graphs/
+__pycache__/
