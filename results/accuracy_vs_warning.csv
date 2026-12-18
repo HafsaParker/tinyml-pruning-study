@@ -1,0 +1,10 @@
+dataset,seed,first_1pt_drop,retro_warning,drop_at_warning,collapse,drop_at_collapse
+MNIST,0,47,68,7.61,69,12.39
+MNIST,42,48,54,3.04,57,9.54
+MNIST,123,51,72,18.08,71,13.34
+FashionMNIST,0,26,41,2.06,53,8.87
+FashionMNIST,42,22,31,4.21,57,15.2
+FashionMNIST,123,24,50,5.79,61,19.53
+KMNIST,0,40,53,7.52,58,14.15
+KMNIST,42,31,46,5.52,55,12.81
+KMNIST,123,33,46,3.95,58,13.59
